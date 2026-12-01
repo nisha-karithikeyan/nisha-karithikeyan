@@ -1,20 +1,22 @@
-"""Builds README.md for github.com/nisha-karithikeyan with one consistent badge style."""
+"""Builds README.md for github.com/nisha-karithikeyan — website-style profile."""
 from pathlib import Path
 from urllib.parse import quote
 
 USER = "nisha-karithikeyan"
-PORTFOLIO = f"https://{USER}.github.io"                 # replace if the portfolio lives elsewhere
-LEETCODE = f"https://leetcode.com/u/{USER}/"            # replace with her real LeetCode username
+PORTFOLIO = f"https://{USER}.github.io"
+LEETCODE = f"https://leetcode.com/u/{USER}/"
 LINKEDIN = "https://www.linkedin.com/in/nisha-karthikeyan/"
 EMAIL = "nishakarithikeyan@gmail.com"
-REPO = f"https://github.com/{USER}"
+
+BADGE_BG = "0F172A"
+BADGE_ACCENT = "22D3EE"
 
 
-def badge(label, logo=None, style="flat-square", color="13233A"):
+def badge(label, logo=None, style="flat-square", color=BADGE_BG):
     text = quote(label.replace("-", "--").replace("_", "__"))
     url = f"https://img.shields.io/badge/{text}-{color}?style={style}"
     if logo:
-        url += f"&logo={logo}&logoColor=5EEAD4"
+        url += f"&logo={logo}&logoColor={BADGE_ACCENT}"
     return f'<img src="{url}" alt="{label}">'
 
 
@@ -30,52 +32,67 @@ def heading(icon, text):
     return f'## <img src="./assets/icons/{icon}.svg" width="28" height="28" align="top" alt=""> {text}'
 
 
-
 contact = " ".join([
     f'<a href="{PORTFOLIO}">{badge("Portfolio", "googlechrome", "for-the-badge")}</a>',
     f'<a href="{LINKEDIN}">{badge("LinkedIn", None, "for-the-badge")}</a>',
     f'<a href="mailto:{EMAIL}">{badge("Email", "gmail", "for-the-badge")}</a>',
     f'<a href="{LEETCODE}">{badge("LeetCode", "leetcode", "for-the-badge")}</a>',
-    badge("Chennai, India", "googlemaps", "for-the-badge"),
 ])
 
 build_cells = [
-    ("Backend systems", icons("python,django,fastapi,postgres,redis", "Python, Django, FastAPI, PostgreSQL, Redis", 36),
+    ("Backend systems",
+     icons("python,django,fastapi,postgres,redis", "Python, Django, FastAPI, PostgreSQL, Redis", 36),
      "APIs, data models and background jobs that stay correct under retries, load and partial failure."),
-    ("AI applications", icons("python,tensorflow", "Python, TensorFlow", 36) + " " + badges(("Gemini", "googlegemini"), ("Ollama", "ollama")),
+    ("AI applications",
+     icons("python,tensorflow", "Python, TensorFlow", 36) + " " + badges(("Gemini", "googlegemini"), ("Ollama", "ollama")),
      "LLM extraction, RAG and safety tooling, measured with labelled data instead of judged by eye."),
-    ("Product frontends", icons("angular,react,ts,tailwind", "Angular, React, TypeScript, Tailwind CSS", 36),
+    ("Product frontends",
+     icons("angular,react,ts,tailwind", "Angular, React, TypeScript, Tailwind CSS", 36),
      "Production screens with reusable components, mobile layouts and clear empty and error states."),
 ]
 build_table = "<table>\n<tr>\n" + "\n".join(
-    f'<td width="33%" valign="top">\n<h4>{t}</h4>\n<p>{ic}</p>\n<p>{d}</p>\n</td>' for t, ic, d in build_cells
+    f'<td width="33%" valign="top">\n<h4>{t}</h4>\n<p>{ic}</p>\n<p>{d}</p>\n</td>'
+    for t, ic, d in build_cells
 ) + "\n</tr>\n</table>"
 
 stack_rows = [
-    ("Languages", icons("python,ts,js,html,css,bash", "Python, TypeScript, JavaScript, HTML, CSS, Bash"), badges(("SQL", "postgresql"))),
-    ("Backend and APIs", icons("django,fastapi", "Django, FastAPI"),
-     badges(("REST", "fastapi"), ("OpenAPI", "openapiinitiative"), ("JWT auth", "jsonwebtokens"), ("Celery", "celery"), ("SQLAlchemy", "sqlalchemy"))),
-    ("Frontend", icons("angular,react,ts,tailwind,vite", "Angular, React, TypeScript, Tailwind CSS, Vite"),
+    ("Languages",
+     icons("python,ts,js,html,css,bash", "Python, TypeScript, JavaScript, HTML, CSS, Bash"),
+     badges(("SQL", "postgresql"))),
+    ("Backend and APIs",
+     icons("django,fastapi", "Django, FastAPI"),
+     badges(("REST", "fastapi"), ("OpenAPI", "openapiinitiative"), ("JWT auth", "jsonwebtokens"),
+            ("Celery", "celery"), ("SQLAlchemy", "sqlalchemy"))),
+    ("Frontend",
+     icons("angular,react,ts,tailwind,vite", "Angular, React, TypeScript, Tailwind CSS, Vite"),
      badges(("Responsive design", "css"), ("Chart.js", "chartdotjs"), ("Monaco Editor", "visualstudiocode"))),
-    ("Data", icons("postgres,redis,sqlite", "PostgreSQL, Redis, SQLite"),
+    ("Data",
+     icons("postgres,redis,sqlite", "PostgreSQL, Redis, SQLite"),
      badges("Indexing and query plans", "Transactions", "Migrations", ("Pandas", "pandas"))),
-    ("Cloud and DevOps", icons("aws,docker,githubactions,linux,git,github", "AWS, Docker, GitHub Actions, Linux, Git, GitHub"),
-     badges(("Netlify", "netlify"), ("Railway", "railway"), "EC2 · RDS · S3 · CloudWatch")),
-    ("Testing and quality", icons("postman", "Postman", 40),
-     badges(("pytest", "pytest"), ("Jest", "jest"), "Hypothesis", "Locust", "Integration tests", "Code review")),
+    ("DevOps",
+     icons("docker,githubactions,linux,git,github", "Docker, GitHub Actions, Linux, Git, GitHub"),
+     badges(("Netlify", "netlify"), ("Railway", "railway"), ("AWS", "amazonaws"))),
+    ("Testing and quality",
+     icons("postman", "Postman"),
+     badges(("pytest", "pytest"), ("Jest", "jest"), "Hypothesis", "Locust",
+            "Integration tests", "Code review")),
     ("Security", "",
-     badges(("OWASP Top 10", "owasp"), ("Semgrep", "semgrep"), "Bandit", "pip-audit", "Secret scanning", "Least privilege")),
-    ("AI and ML", icons("tensorflow", "TensorFlow"),
-     badges(("Gemini API", "googlegemini"), ("Ollama", "ollama"), ("Keras", "keras"), "RAG", "Structured outputs", "Precision and recall evaluation", "OCR")),
+     badges(("OWASP Top 10", "owasp"), ("Semgrep", "semgrep"), "Bandit", "pip-audit",
+            "Secret scanning", "Least privilege")),
+    ("AI and ML",
+     icons("tensorflow", "TensorFlow"),
+     badges(("Gemini API", "googlegemini"), ("Ollama", "ollama"), ("Keras", "keras"),
+            "RAG", "Structured outputs", "Precision and recall evaluation", "OCR")),
     ("Optimisation and geometry", "",
-     badges(("NumPy", "numpy"), "Shapely", ("OR-Tools", "google"), "Set cover", "Greedy vs exact ILP")),
-    ("Data apps", "", badges(("Streamlit", "streamlit"), "Matplotlib", "ReportLab")),
+     badges(("NumPy", "numpy"), "Shapely", ("OR-Tools", "google"),
+            "Set cover", "Greedy vs exact ILP")),
+    ("Data apps", "",
+     badges(("Streamlit", "streamlit"), "Matplotlib", "ReportLab")),
 ]
 stack_table = "<table>\n" + "\n".join(
-    f'<tr>\n<td width="190"><b>{name}</b></td>\n<td>{ic}{"<br>" if ic else ""}{bd}</td>\n</tr>' for name, ic, bd in stack_rows
+    f'<tr>\n<td width="190"><b>{name}</b></td>\n<td>{ic}{"<br>" if ic else ""}{bd}</td>\n</tr>'
+    for name, ic, bd in stack_rows
 ) + "\n</table>"
-
-
 
 strengths = """| Strength | What it looks like in practice |
 | --- | --- |
@@ -85,7 +102,7 @@ strengths = """| Strength | What it looks like in practice |
 | **Testing** | Unit, integration and API tests with pytest and Jest, plus property-based fuzzing and load testing |
 | **Security** | Input validation, parameterised queries, secret management, least privilege and OWASP-aware code review |
 | **Applied AI** | LLM integration with structured outputs, schema validation, RAG and precision and recall evaluation |
-| **Cloud delivery** | Dockerised services, GitHub Actions CI/CD and deployment on AWS (EC2, RDS, S3) |
+| **Deployment** | Dockerised services, GitHub Actions CI/CD and deployment to production infrastructure |
 | **Frontend craft** | Reusable Angular and React components, responsive layouts and clear empty, error and permission states |
 | **Problem solving** | Data structures, algorithms and optimisation, including greedy vs exact approaches and complexity trade-offs |"""
 
@@ -100,11 +117,10 @@ education = f"""<table>
 <td width="50%" valign="top">
 <h4>B.Tech, Information Technology</h4>
 <p>Meenakshi College of Engineering (Anna University), Chennai<br>2021 – 2025 · CGPA 8.6 / 10</p>
-<p>{badges("Data Structures", "Algorithms", "OOP", "DBMS", "Operating Systems", "Computer Networks", "Software Engineering", "Distributed Systems", "Cloud Computing", "Machine Learning", "Information Security")}</p>
+<p>{badges("Data Structures", "Algorithms", "OOP", "DBMS", "Operating Systems", "Computer Networks", "Software Engineering", "Distributed Systems", "Machine Learning", "Information Security")}</p>
 </td>
 <td width="50%" valign="top">
 <h4>Credentials</h4>
-<p>{icons("aws", "AWS", 28)}&nbsp; <b>AWS Certified Cloud Practitioner</b></p>
 <p><a href="{LEETCODE}">{badge("LeetCode practice", "leetcode")}</a> Arrays, graphs, trees, sliding window, DP</p>
 <p>{badge("English: professional working proficiency")}</p>
 </td>
@@ -113,7 +129,7 @@ education = f"""<table>
 
 
 def card(path, alt, width):
-    base = f"./profile-summary-card-output"
+    base = "./profile-summary-card-output"
     return f"""<picture>
   <source media="(prefers-color-scheme: dark)" srcset="{base}/github_dark/{path}">
   <source media="(prefers-color-scheme: light)" srcset="{base}/github/{path}">
@@ -137,8 +153,8 @@ activity = f"""<p align="center">
 
 readme = f"""<!--
   Profile README for github.com/{USER}
-  Assets live in ./assets; activity cards and the contribution snake are generated by the workflows in .github/workflows.
-  Before publishing, check the portfolio and LeetCode URLs at the top of build_readme.py.
+  Assets live in ./assets; activity cards and the contribution snake are generated
+  by the workflows in .github/workflows.
 -->
 
 <a href="{PORTFOLIO}">
@@ -151,7 +167,7 @@ readme = f"""<!--
 
 {heading("about", "About me")}
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami returns Nisha Karthikeyan, software engineer at Xenovex Technologies, Chennai. Focus: backend systems in Python, Django and FastAPI; AI applications with LLMs, RAG and measured accuracy; production frontends in Angular and React. Motto: build it right, test it hard, ship it clean.">
+<img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami returns Nisha Karthikeyan, software engineer at Xenovex Technologies, Chennai. Focus: backend systems, AI applications, production frontends. Motto: build it right, test it hard, ship it clean.">
 
 I build software that keeps working after launch day. At **Xenovex Technologies** I've built a full government platform end to end and 15+ production screens used daily by students, professors and administrators.
 

@@ -1,103 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
-  <title id="title">Nisha Karthikeyan, Software Engineer at Xenovex Technologies</title>
-  <desc id="desc">Python backends, AI applications and full-stack products. Drawn as a floor plan where backend, AI and frontend rooms are fully covered.</desc>
-  <style>
-    .name { font: 700 72px 'Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif; fill: #E8EEF5; letter-spacing: -1.5px; }
-    .role { font: 600 22px 'Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif; fill: #5EEAD4; }
-    .desc { font: 400 16px 'Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif; fill: #9FB0C6; }
-    .chip { font: 500 15px 'Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif; fill: #E8EEF5; }
-    .room { font: 500 13px 'Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif; fill: #9FB0C6; paint-order: stroke; stroke: #13283F; stroke-width: 5px; }
-    .cam  { font: 500 12px 'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace; fill: #F5B841; paint-order: stroke; stroke: #13283F; stroke-width: 5px; }
-    .legend { font: 500 13px 'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="htitle hdesc">
+  <title id="htitle">Nisha Karthikeyan — Software Engineer at Xenovex Technologies</title>
+  <desc id="hdesc">Python backends, AI applications and full-stack products.</desc>
   <defs>
-    <clipPath id="card"><rect width="1200" height="340" rx="20"/></clipPath>
-    <clipPath id="building"><rect x="660" y="40" width="490" height="260"/></clipPath>
-    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#5EEAD4" stroke-opacity="0.07"/>
-    </pattern>
-    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse">
-      <path d="M120 0H0V120" fill="none" stroke="#5EEAD4" stroke-opacity="0.14"/>
-    </pattern>
-    <pattern id="samples" x="660" y="40" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="10" r="1.6" fill="#5EEAD4" fill-opacity="0.6"/>
-    </pattern>
-    <radialGradient id="cone" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="240">
-      <stop offset="0" stop-color="#F5B841" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#F5B841" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="veil" x1="0" x2="1">
-      <stop offset="0" stop-color="#0F1C2E" stop-opacity="0.95"/>
-      <stop offset="0.75" stop-color="#0F1C2E" stop-opacity="0.85"/>
-      <stop offset="1" stop-color="#0F1C2E" stop-opacity="0"/>
-    </linearGradient>
+    <clipPath id="hclip"><rect width="1200" height="400" rx="16"/></clipPath>
   </defs>
-
-  <g clip-path="url(#card)">
-    <rect width="1200" height="340" fill="#0F1C2E"/>
-    <rect width="1200" height="340" fill="url(#minor)"/>
-    <rect width="1200" height="340" fill="url(#major)"/>
-    <rect width="640" height="340" fill="url(#veil)"/>
-
-    <!-- Floor plan: three rooms, each covered by a sweeping camera -->
-    <g clip-path="url(#building)">
-      <rect x="660" y="40" width="490" height="260" fill="#13283F"/>
-      <rect x="660" y="40" width="490" height="260" fill="url(#samples)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="1.8s" fill="freeze"/>
-      </rect>
-      
-    <g transform="translate(666 46) rotate(52)">
-      <path d="M0 0L196.6 -137.7A240 240 0 0 1 196.6 137.7Z" fill="url(#cone)" stroke="#F5B841" stroke-opacity="0.35" stroke-width="1">
-        <animateTransform attributeName="transform" type="rotate" values="-9;9;-9" dur="9s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
-      </path>
-    </g>
-      
-    <g transform="translate(1144 46) rotate(150)">
-      <path d="M0 0L196.6 -137.7A240 240 0 0 1 196.6 137.7Z" fill="url(#cone)" stroke="#F5B841" stroke-opacity="0.35" stroke-width="1">
-        <animateTransform attributeName="transform" type="rotate" values="-9;9;-9" dur="9s" begin="-3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
-      </path>
-    </g>
-      
-    <g transform="translate(1144 294) rotate(212)">
-      <path d="M0 0L196.6 -137.7A240 240 0 0 1 196.6 137.7Z" fill="url(#cone)" stroke="#F5B841" stroke-opacity="0.35" stroke-width="1">
-        <animateTransform attributeName="transform" type="rotate" values="-9;9;-9" dur="9s" begin="-6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
-      </path>
-    </g>
-    </g>
-
-    <g fill="none" stroke="#E8EEF5" stroke-opacity="0.85" stroke-width="4" stroke-linecap="square">
-      <rect x="660" y="40" width="490" height="260"/>
-      <path d="M860 40V150M860 195V300M860 180H990M1035 180H1150"/>
-    </g>
-    <g fill="none" stroke="#7C8BA1" stroke-width="1.5">
-      <path d="M860 195H815"/>
-      <path d="M860 150A45 45 0 0 0 815 195" stroke-dasharray="3 4"/>
-      <path d="M1035 180V225"/>
-      <path d="M990 180A45 45 0 0 0 1035 225" stroke-dasharray="3 4"/>
-    </g>
-
-    <text class="room" x="760" y="252" text-anchor="middle">Backend</text>
-    <text class="room" x="1005" y="120" text-anchor="middle">AI lab</text>
-    <text class="room" x="960" y="252" text-anchor="middle">Frontend</text>
-
-    <g fill="#F5B841" stroke="#0F1C2E" stroke-width="3">
-      <circle cx="666" cy="46" r="7"/>
-      <circle cx="1144" cy="46" r="7"/>
-      <circle cx="1144" cy="294" r="7"/>
-    </g>
-    <text class="cam" x="680" y="72">cam 1</text>
-    <text class="cam" x="1132" y="72" text-anchor="end">cam 2</text>
-    <text class="cam" x="1132" y="280" text-anchor="end">cam 3</text>
-
-    <text class="legend" x="660" y="326"><tspan fill="#F5B841">3 disciplines</tspan><tspan fill="#5EEAD4" dx="28">full-stack coverage</tspan><tspan fill="#9FB0C6" dx="28">0 blind spots</tspan></text>
-
-    <!-- Name block -->
-    <text class="name" x="60" y="112">Nisha</text>
-    <text class="name" x="60" y="184">Karthikeyan</text>
-    <text class="role" x="64" y="228">Software Engineer at Xenovex Technologies</text>
-    <text class="desc" x="64" y="258">Python backends, AI applications and full-stack products</text>
-    <rect x="64" y="278" width="404" height="34" rx="17" fill="#F5B841" fill-opacity="0.08" stroke="#F5B841" stroke-opacity="0.6"/>
-    <circle cx="84" cy="295" r="5" fill="#F5B841"/>
-    <text class="chip" x="98" y="300">Python · Django · FastAPI · Angular · PostgreSQL</text>
+  <g clip-path="url(#hclip)">
+    <rect width="1200" height="400" fill="#0B1121"/>
+    <rect x="700" y="30" width="470" height="340" rx="20" fill="#111827"/>
+    <line x1="850" y1="105" x2="1015" y2="78" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1.5"/>
+    <line x1="850" y1="105" x2="1115" y2="155" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1.5"/>
+    <line x1="850" y1="105" x2="760" y2="225" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1.5"/>
+    <line x1="850" y1="105" x2="950" y2="198" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1.5"/>
+    <line x1="850" y1="105" x2="878" y2="318" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1.5"/>
+    <line x1="1015" y1="78" x2="1115" y2="155" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1.5"/>
+    <line x1="760" y1="225" x2="950" y2="198" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1.5"/>
+    <line x1="950" y1="198" x2="1078" y2="268" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1.5"/>
+    <line x1="950" y1="198" x2="1115" y2="155" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1.5"/>
+    <line x1="878" y1="318" x2="760" y2="225" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1.5"/>
+    <circle cx="850" cy="105" r="30" fill="#22D3EE" fill-opacity="0.35"><animate attributeName="fill-opacity" values="0.35;0.47;0.35" dur="4.5s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <text x="850" y="109" text-anchor="middle" style="font:500 10px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#E2E8F0;fill-opacity:0.55;">API</text>
+    <circle cx="1015" cy="78" r="20" fill="#22D3EE" fill-opacity="0.2"></circle>
+    <text x="1015" y="82" text-anchor="middle" style="font:500 10px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#E2E8F0;fill-opacity:0.55;">Auth</text>
+    <circle cx="1115" cy="155" r="24" fill="#22D3EE" fill-opacity="0.28"><animate attributeName="fill-opacity" values="0.28;0.4;0.28" dur="5.0s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <text x="1115" y="159" text-anchor="middle" style="font:500 10px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#E2E8F0;fill-opacity:0.55;">DB</text>
+    <circle cx="760" cy="225" r="24" fill="#22D3EE" fill-opacity="0.3"></circle>
+    <text x="760" y="229" text-anchor="middle" style="font:500 10px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#E2E8F0;fill-opacity:0.55;">AI</text>
+    <circle cx="950" cy="198" r="18" fill="#22D3EE" fill-opacity="0.18"></circle>
+    <text x="950" y="202" text-anchor="middle" style="font:500 10px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#E2E8F0;fill-opacity:0.55;">Jobs</text>
+    <circle cx="1078" cy="268" r="16" fill="#22D3EE" fill-opacity="0.15"></circle>
+    <text x="1078" y="272" text-anchor="middle" style="font:500 10px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#E2E8F0;fill-opacity:0.55;">Cache</text>
+    <circle cx="878" cy="318" r="26" fill="#22D3EE" fill-opacity="0.25"><animate attributeName="fill-opacity" values="0.25;0.37;0.25" dur="4.0s" begin="3.0s" repeatCount="indefinite"/></circle>
+    <text x="878" y="322" text-anchor="middle" style="font:500 10px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#E2E8F0;fill-opacity:0.55;">UI</text>
+    <circle r="2" fill="#22D3EE" fill-opacity="0.5"><animateMotion path="M850,105 L1115,155" dur="8.0s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <circle r="2" fill="#22D3EE" fill-opacity="0.5"><animateMotion path="M760,225 L950,198" dur="6.0s" begin="2.0s" repeatCount="indefinite"/></circle>
+    <circle r="2" fill="#22D3EE" fill-opacity="0.5"><animateMotion path="M850,105 L878,318" dur="10.0s" begin="4.0s" repeatCount="indefinite"/></circle>
+    <circle r="2" fill="#22D3EE" fill-opacity="0.5"><animateMotion path="M950,198 L1078,268" dur="5.0s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <text x="80" y="150" style="font:800 86px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#E2E8F0;letter-spacing:-2.5px;">Nisha</text>
+    <text x="80" y="242" style="font:800 86px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#E2E8F0;letter-spacing:-2.5px;">Karthikeyan</text>
+    <rect x="84" y="262" width="100" height="5" rx="2.5" fill="#22D3EE"/>
+    <text x="84" y="300" style="font:600 22px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#22D3EE;">Software Engineer at Xenovex Technologies</text>
+    <text x="84" y="332" style="font:400 17px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#94A3B8;">Python backends · AI applications · Full-stack products</text>
+    <text x="84" y="370" style="font:400 15px 'Inter','Segoe UI Variable Display','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',sans-serif;fill:#64748B;"><tspan fill="#FBBF24">●</tspan>  Chennai, India</text>
   </g>
 </svg>
