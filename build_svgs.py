@@ -89,16 +89,13 @@ CHAR = 9.2
 TOP, STEP, TX = 82, 27, 28
 term_lines = [
     ("cmd", [("$ ", ACCENT), ("whoami", INK)], 0.3),
-    ("out", [("Nisha Karthikeyan, software engineer at Xenovex Technologies, Chennai", MUTED)], 1.1),
-    ("cmd", [("$ ", ACCENT), ("cat focus.txt", INK)], 1.6),
-    ("out", [("Backend systems in Python, Django and FastAPI", MUTED)], 2.6),
-    ("out", [("AI applications with LLMs, RAG and measured accuracy", MUTED)], 2.75),
-    ("out", [("Production frontends in Angular and React", MUTED)], 2.9),
-    ("cmd", [("$ ", ACCENT), ("./ship --checks tests,ci,security,docs", INK)], 3.4),
-    ("out", [("✓ ", ACCENT), ("tested   ", INK), ("✓ ", ACCENT), ("containerised   ", INK),
-             ("✓ ", ACCENT), ("deployed   ", INK), ("✓ ", ACCENT), ("documented", INK)], 4.9),
-    ("cmd", [("$ ", ACCENT), ("echo $MOTTO", INK)], 5.4),
-    ("out", [("Build it right, test it hard, ship it clean.", WARM)], 6.3),
+    ("out", [("Nisha Karthikeyan, software engineer at Xenovex Technologies", MUTED)], 1.1),
+    ("cmd", [("$ ", ACCENT), ("cat stack.txt", INK)], 1.6),
+    ("out", [("Python · Django · FastAPI · PostgreSQL · Redis", MUTED)], 2.4),
+    ("out", [("Angular · React · TypeScript · Tailwind", MUTED)], 2.55),
+    ("out", [("TensorFlow · Gemini · Ollama · RAG", MUTED)], 2.7),
+    ("cmd", [("$ ", ACCENT), ("ls projects/recent/", INK)], 3.2),
+    ("out", [("government-platform/   medical-edu-portal/   llm-assistant/", WARM)], 4.0),
 ]
 
 clips, texts = [], []
@@ -123,7 +120,7 @@ prompt_y = TOP + len(term_lines) * STEP
 term_h = prompt_y + 30
 
 terminal = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {term_h}" width="900" height="{term_h}" role="img" aria-labelledby="ttitle">
-  <title id="ttitle">Terminal: whoami → Nisha Karthikeyan, software engineer. Focus: backends, AI, frontends. Motto: build it right, test it hard, ship it clean.</title>
+  <title id="ttitle">Terminal: whoami → Nisha Karthikeyan, software engineer at Xenovex Technologies. Stack and recent projects.</title>
   <style>
     text {{ font: 400 15px {MONO}; white-space: pre; }}
     .bar {{ font: 500 13px {MONO}; fill: {DIM}; }}
@@ -151,16 +148,15 @@ terminal = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {term_h}
 
 # ───────────────────────────────────────── FOOTER ───────────────────
 footer = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-labelledby="ftitle">
-  <title id="ftitle">Thanks for stopping by. Let's build something reliable. nishakarithikeyan@gmail.com</title>
+  <title id="ftitle">Get in touch — nishakarithikeyan@gmail.com</title>
   <defs>
     <clipPath id="fclip"><rect width="1200" height="140" rx="16"/></clipPath>
   </defs>
   <g clip-path="url(#fclip)">
     <rect width="1200" height="140" fill="{BG}"/>
-    <rect x="80" y="20" width="5" height="100" rx="2.5" fill="{ACCENT}" fill-opacity="0.4"/>
-    <text x="104" y="62" style="font:700 28px {SANS};fill:{INK};">Thanks for stopping by.</text>
-    <text x="104" y="92" style="font:400 17px {SANS};fill:{MUTED};">Let's build something reliable.</text>
-    <text x="104" y="118" style="font:500 14px {SANS};fill:{ACCENT};">nishakarithikeyan@gmail.com</text>
+    <rect x="80" y="30" width="5" height="80" rx="2.5" fill="{ACCENT}" fill-opacity="0.4"/>
+    <text x="104" y="65" style="font:600 24px {SANS};fill:{INK};">Get in touch</text>
+    <text x="104" y="98" style="font:500 15px {SANS};fill:{ACCENT};">nishakarithikeyan@gmail.com</text>
   </g>
 </svg>
 """

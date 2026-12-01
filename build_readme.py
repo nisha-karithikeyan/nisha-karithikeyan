@@ -42,13 +42,13 @@ contact = " ".join([
 build_cells = [
     ("Backend systems",
      icons("python,django,fastapi,postgres,redis", "Python, Django, FastAPI, PostgreSQL, Redis", 36),
-     "APIs, data models and background jobs that stay correct under retries, load and partial failure."),
+     "REST APIs, background jobs and data pipelines."),
     ("AI applications",
      icons("python,tensorflow", "Python, TensorFlow", 36) + " " + badges(("Gemini", "googlegemini"), ("Ollama", "ollama")),
-     "LLM extraction, RAG and safety tooling, measured with labelled data instead of judged by eye."),
+     "LLM pipelines, RAG and structured extraction."),
     ("Product frontends",
      icons("angular,react,ts,tailwind", "Angular, React, TypeScript, Tailwind CSS", 36),
-     "Production screens with reusable components, mobile layouts and clear empty and error states."),
+     "Component libraries, responsive layouts and data views."),
 ]
 build_table = "<table>\n<tr>\n" + "\n".join(
     f'<td width="33%" valign="top">\n<h4>{t}</h4>\n<p>{ic}</p>\n<p>{d}</p>\n</td>'
@@ -167,15 +167,11 @@ readme = f"""<!--
 
 {heading("about", "About me")}
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami returns Nisha Karthikeyan, software engineer at Xenovex Technologies, Chennai. Focus: backend systems, AI applications, production frontends. Motto: build it right, test it hard, ship it clean.">
+<img src="./assets/terminal.svg" width="100%" alt="Terminal showing stack and recent projects.">
 
-I build software that keeps working after launch day. At **Xenovex Technologies** I've built a full government platform end to end and 15+ production screens used daily by students, professors and administrators.
+Software engineer at **Xenovex Technologies**, Chennai. I work across the stack — Django and FastAPI on the backend, Angular and React on the frontend, and LLM tooling with structured outputs and RAG.
 
-Three things I hold my work to:
-
-- **Correct under pressure.** Idempotent jobs, transactions and retries, with tests for the failure paths, not only the happy path.
-- **AI you can check.** Structured outputs, schema validation, source snippets and precision and recall on labelled data.
-- **Easy to hand over.** Every repository has a README, an architecture diagram, setup steps, tests and known limitations.
+Recent work: a government platform built end to end in Django + PostgreSQL, and 15+ production screens for a medical education product.
 
 {heading("build", "What I build")}
 
@@ -202,7 +198,7 @@ Three things I hold my work to:
 {activity}
 
 <a href="mailto:{EMAIL}">
-  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by. Let's build something reliable. {EMAIL}">
+  <img src="./assets/footer.svg" width="100%" alt="Get in touch — {EMAIL}">
 </a>
 """
 

@@ -14,15 +14,11 @@
 
 ## <img src="./assets/icons/about.svg" width="28" height="28" align="top" alt=""> About me
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami returns Nisha Karthikeyan, software engineer at Xenovex Technologies, Chennai. Focus: backend systems, AI applications, production frontends. Motto: build it right, test it hard, ship it clean.">
+<img src="./assets/terminal.svg" width="100%" alt="Terminal showing stack and recent projects.">
 
-I build software that keeps working after launch day. At **Xenovex Technologies** I've built a full government platform end to end and 15+ production screens used daily by students, professors and administrators.
+Software engineer at **Xenovex Technologies**, Chennai. I work across the stack — Django and FastAPI on the backend, Angular and React on the frontend, and LLM tooling with structured outputs and RAG.
 
-Three things I hold my work to:
-
-- **Correct under pressure.** Idempotent jobs, transactions and retries, with tests for the failure paths, not only the happy path.
-- **AI you can check.** Structured outputs, schema validation, source snippets and precision and recall on labelled data.
-- **Easy to hand over.** Every repository has a README, an architecture diagram, setup steps, tests and known limitations.
+Recent work: a government platform built end to end in Django + PostgreSQL, and 15+ production screens for a medical education product.
 
 ## <img src="./assets/icons/build.svg" width="28" height="28" align="top" alt=""> What I build
 
@@ -31,17 +27,17 @@ Three things I hold my work to:
 <td width="33%" valign="top">
 <h4>Backend systems</h4>
 <p><img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis&theme=dark" height="36" alt="Python, Django, FastAPI, PostgreSQL, Redis"></p>
-<p>APIs, data models and background jobs that stay correct under retries, load and partial failure.</p>
+<p>REST APIs, background jobs and data pipelines.</p>
 </td>
 <td width="33%" valign="top">
 <h4>AI applications</h4>
 <p><img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark" height="36" alt="Python, TensorFlow"> <img src="https://img.shields.io/badge/Gemini-0F172A?style=flat-square&logo=googlegemini&logoColor=22D3EE" alt="Gemini"> <img src="https://img.shields.io/badge/Ollama-0F172A?style=flat-square&logo=ollama&logoColor=22D3EE" alt="Ollama"></p>
-<p>LLM extraction, RAG and safety tooling, measured with labelled data instead of judged by eye.</p>
+<p>LLM pipelines, RAG and structured extraction.</p>
 </td>
 <td width="33%" valign="top">
 <h4>Product frontends</h4>
 <p><img src="https://skillicons.dev/icons?i=angular,react,ts,tailwind&theme=dark" height="36" alt="Angular, React, TypeScript, Tailwind CSS"></p>
-<p>Production screens with reusable components, mobile layouts and clear empty and error states.</p>
+<p>Component libraries, responsive layouts and data views.</p>
 </td>
 </tr>
 </table>
@@ -159,5 +155,5 @@ Three things I hold my work to:
 </picture>
 
 <a href="mailto:nishakarithikeyan@gmail.com">
-  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by. Let's build something reliable. nishakarithikeyan@gmail.com">
+  <img src="./assets/footer.svg" width="100%" alt="Get in touch — nishakarithikeyan@gmail.com">
 </a>
